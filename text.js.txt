@@ -1,1 +1,1 @@
-console.log("New change for PR");
+console.log("PR change from new branch");
